@@ -8,3 +8,5 @@
 - [display.update()](display_update)
 - [display.Sprite()](display_Sprite)
 - [display.drawSprite()](display_drawSprite)
+- [display.getPixel()](display_getPixel)
+- [display.setPixel()](display_setPixel)
